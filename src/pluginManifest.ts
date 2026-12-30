@@ -27,14 +27,16 @@ export const PLUGIN_MANIFEST: PluginPackageManifest = Object.freeze({
   defaultStatus: 'hidden',
   hostDependencies: Object.freeze([
     '@app/ModuleHider',
+    '@utils/browserUiHelpers',
+    '@utils/lazyRoute',
   ]),
   sourceFileCount: 6,
   sourceFiles: Object.freeze([
-    'src/components/routes/memo.tsx',
     'src/components/SpeciesMemoScreen.tsx',
+    'src/components/routes/memo.tsx',
     'src/components/speciesDashboard/PinnedMemoCard.tsx',
-    'src/domain/speciesMemo.ts',
     'src/domain/memoTemplates.ts',
+    'src/domain/speciesMemo.ts',
     'src/hooks/workspaceStore/useMemoAndTaskActions.ts',
   ]),
 });
