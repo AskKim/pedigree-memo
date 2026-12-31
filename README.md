@@ -2,11 +2,11 @@
 
 Species memo pad route, pinned dashboard card, memo templates, and memo store actions for The Free Pedigree Project.
 
-- **Version:** `0.1.0-alpha.1` (Alpha V1)
+- **Version:** `0.1.0-alpha.2` (Alpha V1)
 - **Module ID:** `memo`
 - **Default status:** `hidden`
 - **License:** `AGPL-3.0-or-later` (dual-licensed with `Apache-2.0`; see `NOTICE`)
-- **Source files:** 6 files under `src/plugin/`
+- **Source files:** 5 files under `src/plugin/`
 
 ## Notes
 
