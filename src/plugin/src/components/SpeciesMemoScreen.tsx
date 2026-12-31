@@ -32,9 +32,9 @@ import {
   Trash2,
 } from 'lucide-react';
 import React, { useEffect, useRef, useState } from 'react';
-import { onBeforeUnload } from '@utils/browserUiHelpers';
-import { BackControl } from './BackControl';
-import { formatReadableDate, localDayIso, SpeciesProfile, todayDateIso } from '../domain/models';
+import { onBeforeUnload } from '@askkim/pedigree-host/utils/browserUiHelpers';
+import { BackControl } from '@askkim/pedigree-host/components/BackControl';
+import { formatReadableDate, localDayIso, SpeciesProfile, todayDateIso } from '@askkim/pedigree-host/domain/models';
 import {
   appendMemoTemplate,
   loadMemoPinPreference,
@@ -51,7 +51,7 @@ import {
   parseMemoBlocks,
   sanitizeSpeciesMemo,
   toggleMemoChecklistLine,
-} from '../domain/speciesMemo';
+} from '@askkim/pedigree-host/speciesMemo';
 
 const SHARED_CLASS_1 = 'min-h-[34px] px-2.5 py-1 rounded-lg border border-[var(--workspace-border)] bg-[var(--workspace-surface)] hover:bg-[var(--workspace-subtle)] text-xs font-medium inline-flex items-center gap-1';
 const SHARED_CLASS_2 = 'bg-[var(--workspace-accent-fill)] text-[var(--workspace-accent-on-fill)]';

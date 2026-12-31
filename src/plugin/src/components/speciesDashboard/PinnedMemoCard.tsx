@@ -17,8 +17,8 @@ import {
   getMemoPinStorageKey,
   loadMemoPinPreference,
 } from '../../domain/memoTemplates';
-import type { SpeciesProfile } from '../../domain/models';
-import { parseMemoBlocks } from '../../domain/speciesMemo';
+import type { SpeciesProfile } from '@askkim/pedigree-host/domain/models';
+import { parseMemoBlocks } from '@askkim/pedigree-host/speciesMemo';
 import { renderInlineTokens } from '../SpeciesMemoScreen';
 
 interface PinnedMemoCardProps {

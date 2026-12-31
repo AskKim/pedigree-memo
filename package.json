@@ -1,6 +1,6 @@
 {
   "name": "@askkim/pedigree-memo",
-  "version": "0.1.0-alpha.4",
+  "version": "0.1.0-alpha.5",
   "private": false,
   "description": "Species memo pad route, pinned dashboard card, memo templates, and memo store actions for The Free Pedigree Project.",
   "license": "AGPL-3.0-or-later",
@@ -29,6 +29,14 @@
     "./memoTemplates": {
       "types": "./src/plugin/src/domain/memoTemplates.ts",
       "import": "./src/plugin/src/domain/memoTemplates.ts"
+    },
+    "./SpeciesMemoScreen": {
+      "types": "./src/plugin/src/components/SpeciesMemoScreen.tsx",
+      "import": "./src/plugin/src/components/SpeciesMemoScreen.tsx"
+    },
+    "./PinnedMemoCard": {
+      "types": "./src/plugin/src/components/speciesDashboard/PinnedMemoCard.tsx",
+      "import": "./src/plugin/src/components/speciesDashboard/PinnedMemoCard.tsx"
     }
   },
   "files": [
