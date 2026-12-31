@@ -1,6 +1,6 @@
 {
   "name": "@askkim/pedigree-memo",
-  "version": "0.1.0-alpha.3",
+  "version": "0.1.0-alpha.4",
   "private": false,
   "description": "Species memo pad route, pinned dashboard card, memo templates, and memo store actions for The Free Pedigree Project.",
   "license": "AGPL-3.0-or-later",

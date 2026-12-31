@@ -11,7 +11,7 @@
  * Zero DOM/React imports; `localStorage` is accessed only via an optional guarded adapter.
  */
 
-import { MAX_SPECIES_MEMO_CHARS, sanitizeSpeciesMemo } from './speciesMemo';
+import { MAX_SPECIES_MEMO_CHARS, sanitizeSpeciesMemo } from '@askkim/pedigree-host/speciesMemo';
 
 type MemoTemplateId =
   | 'feed-ratio'

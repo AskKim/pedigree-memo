@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.0-alpha.4
+
+- Rewrote `memoTemplates.ts` import from `./speciesMemo` to `@askkim/pedigree-host/speciesMemo`.
+
 ## 0.1.0-alpha.3
 
 - Removed duplicate `speciesMemo.ts` (now owned solely by `@askkim/pedigree-host/speciesMemo`) and added named subpath export `./memoTemplates`.
